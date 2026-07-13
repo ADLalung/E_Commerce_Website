@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App global styles */
+/* Use Tailwind utility classes for colors; avoid direct theme() calls here. */
+
+html,
+body,
+#__next {
+    height: 100%;
+}
+
+/* Ensure media and images are constrained */
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Simple utility for line clamping if needed */
+.line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}

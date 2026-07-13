@@ -1,7 +1,7 @@
-export default function () {
+export default function AdminPage() {
     return (
-        <div className="display-flex flex-col justify-center items-center">
+        <div className="flex flex-col justify-center items-center">
             <h2>Admin Dashboard</h2>
         </div>
-    )
+    );
 }
